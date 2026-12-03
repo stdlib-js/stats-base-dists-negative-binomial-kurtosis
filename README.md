@@ -41,13 +41,13 @@ limitations under the License.
 
 The [excess kurtosis][kurtosis] for a [negative binomial][negative-binomial-distribution] random variable is
 
-<!-- <equation class="equation" label="eq:negative_binomial_kurtosis" align="center" raw="\operatorname{Kurt}\left( X \right) = \frac{6}{r} + \frac{(1-p)^{2}}{pr}" alt="Excess kurtosis for a negative binomial distribution."> -->
+<!-- <equation class="equation" label="eq:negative_binomial_kurtosis" align="center" raw="\operatorname{Kurt}\left( X \right) = \frac{6}{r} + \frac{p^{2}}{r(1-p)}" alt="Excess kurtosis for a negative binomial distribution."> -->
 
 ```math
-\mathop{\mathrm{Kurt}}\left( X \right) = \frac{6}{r} + \frac{(1-p)^{2}}{pr}
+\mathop{\mathrm{Kurt}}\left( X \right) = \frac{6}{r} + \frac{p^{2}}{r(1-p)}
 ```
 
-<!-- <div class="equation" align="center" data-raw-text="\operatorname{Kurt}\left( X \right) = \frac{6}{r} + \frac{(1-p)^{2}}{pr}" data-equation="eq:negative_binomial_kurtosis">
+<!-- <div class="equation" align="center" data-raw-text="\operatorname{Kurt}\left( X \right) = \frac{6}{r} + \frac{p^{2}}{r(1-p)}" data-equation="eq:negative_binomial_kurtosis">
     <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@51534079fef45e990850102147e8945fb023d1d0/lib/node_modules/@stdlib/stats/base/dists/negative-binomial/kurtosis/docs/img/equation_negative_binomial_kurtosis.svg" alt="Excess kurtosis for a negative binomial distribution.">
     <br>
 </div> -->
@@ -289,6 +289,11 @@ For more information on the project, filing bug reports and feature requests, an
 
 ---
 
+## License
+
+See [LICENSE][stdlib-license].
+
+
 ## Copyright
 
 Copyright &copy; 2016-2026. The Stdlib [Authors][stdlib-authors].
@@ -334,6 +339,8 @@ Copyright &copy; 2016-2026. The Stdlib [Authors][stdlib-authors].
 [esm-url]: https://github.com/stdlib-js/stats-base-dists-negative-binomial-kurtosis/tree/esm
 [esm-readme]: https://github.com/stdlib-js/stats-base-dists-negative-binomial-kurtosis/blob/esm/README.md
 [branches-url]: https://github.com/stdlib-js/stats-base-dists-negative-binomial-kurtosis/blob/main/branches.md
+
+[stdlib-license]: https://raw.githubusercontent.com/stdlib-js/stats-base-dists-negative-binomial-kurtosis/main/LICENSE
 
 [negative-binomial-distribution]: https://en.wikipedia.org/wiki/Negative_binomial_distribution
 
